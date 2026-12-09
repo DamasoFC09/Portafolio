@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dámaso Figueredo | Portafolio</title>
+	<meta name="description" content="Portafolio de Dámaso Figueredo: scripts de automatización en Batch y Bash, desarrollo web y programación en Rust.">
+	<meta name="theme-color" content="#000000">
+	<meta property="og:title" content="Dámaso Figueredo | Portafolio">
+	<meta property="og:description" content="Scripts de automatización en Batch y Bash, desarrollo web y programación en Rust.">
+	<meta property="og:type" content="website">
+
+	<script>
+		(function (h) {
+			if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+				h.classList.add('intro');
+				setTimeout(function () { h.classList.add('listo'); }, 2500);
+			}
+		})(document.documentElement);
+	</script>
+
+	<link rel="icon" href="img/SPDicono.png" type="image/png">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+	<link rel="preload" as="image" href="img/blackhole.webp" type="image/webp">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<!-- ============ INICIO (pantalla completa) ============ -->
+	<header class="inicio" id="inicio">
+		<div class="inicio__escena" aria-hidden="true">
+			<div class="inicio__fondo"><div class="inicio__imagen"></div></div>
+			<div class="inicio__brillo"></div>
+			<canvas class="inicio__estrellas"></canvas>
+		</div>
+		<!-- Franjas negras de la entrada cinematográfica -->
+		<div class="inicio__franja inicio__franja--arriba" aria-hidden="true"></div>
+		<div class="inicio__franja inicio__franja--abajo" aria-hidden="true"></div>
+
+		<div class="inicio__contenido">
+			<h1 class="inicio__titulo">
+				<span class="inicio__linea inicio__linea--rojo">BIENVENIDO</span>
+				<span class="inicio__linea">A</span>
+				<span class="inicio__linea">MI</span>
+				<span class="inicio__linea inicio__linea--rojo">PORTAFOLIO</span>
+			</h1>
+
+			<nav class="etiquetas" aria-label="Áreas del portafolio">
+				<a class="etiqueta etiqueta--windows" href="#batch-windows">
+					<span class="etiqueta__titulo">BATCH / WINDOWS</span>
+					<span class="etiqueta__texto">Scripts de automatización para Windows CMD.</span>
+					<svg class="etiqueta__icono" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 5v7H5"/></svg>
+				</a>
+				<a class="etiqueta etiqueta--linux" href="#scripting">
+					<span class="etiqueta__titulo">BASH / LINUX</span>
+					<span class="etiqueta__texto">Scripts en Bash para automatizar tareas y monitorizar usuarios y procesos.</span>
+					<svg class="etiqueta__icono" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 5v7H5"/></svg>
+				</a>
+				<a class="etiqueta etiqueta--rust" href="#rust">
+					<span class="etiqueta__titulo">RUST</span>
+					<span class="etiqueta__texto">Programación básica en Rust y un editor de Markdown en desarrollo.</span>
+					<svg class="etiqueta__icono" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 5v7H5"/></svg>
+				</a>
+				<a class="etiqueta etiqueta--web" href="#web">
+					<span class="etiqueta__titulo">WEB</span>
+					<span class="etiqueta__texto">Creación y mantenimiento de sitios web, del frontend al backend.</span>
+					<svg class="etiqueta__icono" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 5v7H5"/></svg>
+				</a>
+			</nav>
+		</div>
+	</header>
+	<!-- ============ FIN DEL INICIO ============ -->
+
+	<main>
+		<!-- ============ INFORMACIÓN ============ -->
+		<section class="seccion" id="informacion" aria-labelledby="titulo-informacion">
+			<div class="seccion__lateral">
+				<h2 class="seccion__titulo" id="titulo-informacion">INFORMACIÓN</h2>
+			</div>
+			<div class="seccion__cuerpo">
+				<div class="texto">
+					<p class="texto__entrada">Hola, soy Dámaso Efraín Figueredo Campo. Programo scripts en Batch y Bash con enfoque en la automatización y el mantenimiento de sistemas operativos. También desarrollo páginas web, tanto en frontend como en backend, y tengo conocimientos básicos de programación en Rust.</p>
+					<p>Desde el colegio me he encargado del mantenimiento de la sala de sistemas, reparando y optimizando sus computadores. Además, le presté servicio técnico al colegio y he asesorado a otras personas en el área de sistemas.</p>
+					<p>Estudio programación de forma autodidacta desde los 15 años. Terminé el bachillerato como técnico en operaciones contables, con el reconocimiento al mejor contador del bachillerato.</p>
+				</div>
+
+				<figure class="terminal" aria-label="Resumen en formato de terminal">
+					<div class="terminal__barra" aria-hidden="true">
+						<span class="terminal__punto"></span>
+						<span class="terminal__punto"></span>
+						<span class="terminal__punto"></span>
+						<span class="terminal__ruta">damaso@portafolio: ~</span>
+					</div>
+<pre class="terminal__pantalla"><span class="terminal__prompt">$</span> whoami
+<span class="terminal__salida">Dámaso Figueredo</span>
+<span class="terminal__prompt">$</span> ls habilidades/
+<span class="terminal__salida">batch/  bash/  rust/  web/</span>
+<span class="terminal__prompt">$</span> cat logros.txt
+<span class="terminal__salida">Técnico en operaciones contables
+Mejor contador del bachillerato
+Más de 30 computadores revisados</span>
+<span class="terminal__prompt">$</span> <span class="terminal__cursor" aria-hidden="true"></span></pre>
+				</figure>
+			</div>
+		</section>
+
+		<!-- ============ PROYECTOS ============ -->
+		<section class="seccion" id="proyectos" aria-labelledby="titulo-proyectos">
+			<div class="seccion__lateral">
+				<h2 class="seccion__titulo" id="titulo-proyectos">PROYECTOS</h2>
+				<p class="seccion__intro">A medida que aprendo, publico proyectos en GitHub. Otros los mantengo de forma local en mis computadores, sobre todo los de Bash, que uso para automatizar tareas en Linux.</p>
+			</div>
+			<div class="seccion__cuerpo">
+				<div class="categoria" id="batch-windows">
+					<h3 class="categoria__titulo">BATCH / WINDOWS</h3>
+
+					<article class="proyecto">
+						<div class="proyecto__cabecera">
+							<h4 class="proyecto__nombre">CLOUDOX</h4>
+							<a class="proyecto__enlace" href="https://github.com/DamasoFC09/CLOUDOX" target="_blank" rel="noopener">
+								github.com/DamasoFC09/CLOUDOX
+								<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>
+							</a>
+						</div>
+						<p>Uno de mis programas favoritos. Es de código abierto y funciona como una nube: respalda proyectos, archivos y carpetas. Es el más funcional y fácil de usar de todos mis proyectos.</p>
+					</article>
+
+					<article class="proyecto">
+						<div class="proyecto__cabecera">
+							<h4 class="proyecto__nombre">AIOS</h4>
+							<a class="proyecto__enlace" href="https://github.com/DamasoFC09/AIOS" target="_blank" rel="noopener">
+								github.com/DamasoFC09/AIOS
+								<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>
+							</a>
+						</div>
+						<p>Mi primer proyecto en Batch, de código abierto. Es un script experimental en el que probé funciones, comandos y conceptos de Batch dentro de un solo programa funcional, que ha pasado por varias versiones.</p>
+					</article>
+				</div>
+
+				<div class="categoria" id="web">
+					<h3 class="categoria__titulo">WEB</h3>
+
+					<article class="proyecto">
+						<div class="proyecto__cabecera">
+							<h4 class="proyecto__nombre">CIFRADO CÉSAR</h4>
+							<a class="proyecto__enlace" href="https://damasofc09.github.io/Cifrado_Cesar/" target="_blank" rel="noopener">
+								damasofc09.github.io/Cifrado_Cesar
+								<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>
+							</a>
+						</div>
+						<p>Lo creé para aprender JavaScript. Cifra texto con el método César, y me gusta porque es lógica pura: números, operaciones, comparaciones y algoritmos. Reúne, en parte, todo lo que me apasiona de programar.</p>
+					</article>
+
+					<article class="proyecto">
+						<div class="proyecto__cabecera">
+							<h4 class="proyecto__nombre">SPDCodeDesign</h4>
+							<a class="proyecto__enlace" href="https://damasofc09.github.io/SPDCodeDesign/" target="_blank" rel="noopener">
+								damasofc09.github.io/SPDCodeDesign
+								<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>
+							</a>
+						</div>
+						<p>La empresa que quiero construir como proyecto de vida: código y diseño en un mismo lugar. Conozco a muchas personas que estudian programación y diseño, y creo que juntos podemos ofrecerle a cualquier empresa un equipo completo para sacar adelante sus proyectos.</p>
+					</article>
+				</div>
+
+				<div class="categoria" id="rust">
+					<h3 class="categoria__titulo">RUST</h3>
+
+					<article class="proyecto">
+						<div class="proyecto__cabecera">
+							<h4 class="proyecto__nombre">EditorMD</h4>
+							<span class="proyecto__estado">En desarrollo</span>
+						</div>
+						<p>Editor de archivos Markdown (.md) de código abierto que muestra los cambios en tiempo real mientras escribes. Genera títulos guiados y enlaces, e incluye muchas opciones de edición para este tipo de archivos. Aunque sigue en desarrollo, ya funciona de forma estable.</p>
+						<p class="proyecto__nota">Disponible para Linux y Windows.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- ============ TRABAJOS ============ -->
+		<section class="seccion" id="trabajos" aria-labelledby="titulo-trabajos">
+			<div class="seccion__lateral">
+				<h2 class="seccion__titulo" id="titulo-trabajos">TRABAJOS</h2>
+				<p class="seccion__intro">Además de mis proyectos personales, he trabajado de forma independiente para distintas personas. He hecho trabajos de muchos tipos, como mudanzas, lavado de motos y carga de cemento, pero aquí me centro en los relacionados con sistemas: es mi área favorita y en la que más me destaco.</p>
+			</div>
+			<div class="seccion__cuerpo seccion__cuerpo--doble">
+				<article class="categoria bloque">
+					<h3 class="bloque__titulo">Servicios de software</h3>
+					<p>Reparación de computadores con fallas en el sistema, detección de virus y análisis de red. He ofrecido mis servicios a amigos, familiares, al colegio y al público mediante anuncios.</p>
+					<p>He revisado más de 30 computadores, la mayoría del colegio, para mejorar su rendimiento y reparar sistemas dañados.</p>
+				</article>
+				<article class="categoria bloque">
+					<h3 class="bloque__titulo">Servicios de hardware</h3>
+					<p>Reparación de computadores con daños físicos leves. He arreglado equipos de amigos, y también los míos, gracias en parte a la experiencia que he ganado junto a conocidos y familiares especializados en esta área.</p>
+				</article>
+			</div>
+		</section>
+
+		<!-- ============ ESPECIALIZACIONES Y EXPERIENCIA ============ -->
+		<section class="seccion" id="especializaciones" aria-labelledby="titulo-especializaciones">
+			<div class="seccion__lateral">
+				<h2 class="seccion__titulo seccion__titulo--largo" id="titulo-especializaciones">ESPECIALIZACIONES Y EXPERIENCIA</h2>
+				<p class="seccion__intro">Las áreas en las que me especializo y en las que tengo más experiencia.</p>
+			</div>
+			<div class="seccion__cuerpo seccion__cuerpo--doble">
+				<article class="categoria bloque" id="scripting">
+					<h3 class="bloque__titulo">Programación en scripting</h3>
+					<p>Mi principal área en programación es el scripting: automatizar tareas y procesos. Lo aplico sobre todo para monitorear servidores y simplificar tareas que normalmente requieren una terminal y muchos comandos.</p>
+				</article>
+				<article class="categoria bloque">
+					<h3 class="bloque__titulo">Contabilidad y finanzas</h3>
+					<p>Soy técnico en Operaciones Contables y Finanzas, con reconocimiento como el mejor del área en mi curso. Como egresado, he trabajado para mi colegio como auxiliar de contabilidad.</p>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<!-- ============ CONTACTO / PIE DE PÁGINA ============ -->
+	<footer class="pie" id="contacto">
+		<div class="seccion">
+			<div class="seccion__lateral">
+				<h2 class="seccion__titulo">CONTACTO</h2>
+				<p class="seccion__intro">Si tienes un proyecto o una propuesta, escríbeme o llámame.</p>
+			</div>
+			<ul class="contacto">
+				<li>
+					<span class="contacto__medio">Correo</span>
+					<a class="contacto__enlace" href="mailto:damasofigueredo2009@gmail.com">damasofigueredo2009@gmail.com</a>
+				</li>
+				<li>
+					<span class="contacto__medio">Teléfono</span>
+					<a class="contacto__enlace" href="tel:+573128137199">+57 312 813 7199</a>
+				</li>
+				<li>
+					<span class="contacto__medio">GitHub</span>
+					<a class="contacto__enlace" href="https://github.com/DamasoFC09" target="_blank" rel="noopener">github.com/DamasoFC09</a>
+				</li>
+			</ul>
+		</div>
+		<p class="pie__derechos">&copy; 2026 Dámaso Figueredo. Todos los derechos reservados.</p>
+	</footer>
+
+	<script src="js/script.js" defer></script>
+</body>
+</html>
